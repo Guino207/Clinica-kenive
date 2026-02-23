@@ -112,8 +112,7 @@
 
 
     <!-- sobre a nossa clinica e os nossos valores -->
-
-         <section class="section about" id="about">
+    <section class="section about" id="about">
         <div class="container">
             <div class="about-content">
                 <div class="about-img">
@@ -153,7 +152,7 @@
     </section>
 
     <!-- Equipa de profissionais da nossa clinica -->
-         <section class="section" id="team">
+     <section class="section" id="team">
         <div class="container">
             <h2 class="section-title">Nossa Equipe</h2>
             <p class="section-subtitle">Profissionais qualificados e dedicados ao seu bem-estar</p>
@@ -217,7 +216,7 @@
     </section>
 
     <!-- Sobre o nosso diferencial como clinica -->
-         <section class="section about" id="about">
+    <section class="section about" id="about">
         <div class="container">
             <div class="about-content">
                 <div class="about-img">
@@ -257,7 +256,7 @@
         </section>
 
    
-        <!-- Como o nosso metodo Angofisiopop funciona -->
+    <!-- Como o nosso metodo Angofisiopop funciona -->
      <section class="section" id="services">
         <div class="container">
             <h2 class="section-title">Método AngoFisiopop</h2>
@@ -288,5 +287,48 @@
                 </div>
                 </div>
             </section>
+
+
+    <!-- Agendar consulta online -->
+    <section class="section appointment" id="appointment">
+        <div class="container">
+            <h2 class="section-title">Agende sua Consulta</h2>
+            <div class="appointment-form">
+                <form id="appointmentForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Nome Completo</label>
+                            <input type="text" id="name" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Número de telefone</label>
+                            <input type="tel" id="phone" class="form-control" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="date">Data Preferencial</label>
+                            <input type="date" id="date" class="form-control" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Mensagem</label>
+                        <textarea id="message" class="form-control" rows="4" placeholder="Descreva brevemente sua condição..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="width: 50%; background: var(--accent); padding-left: 13%;">
+                                  Enviar Agendamento
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
 
 </body>
