@@ -4,14 +4,14 @@
             navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
         });
 
-        // Form Submission
+
         document.getElementById('appointmentForm').addEventListener('submit', function(e) {
             e.preventDefault();
             alert('Agendamento enviado com sucesso! Entraremos em contato em até 24 horas.');
             this.reset();
         });
 
-        // Smooth Scrolling
+
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function(e) {
                 e.preventDefault();
@@ -25,7 +25,7 @@
                         behavior: 'smooth'
                     });
                     
-                    // Close mobile menu if open
+
                     if(window.innerWidth <= 768) {
                         document.querySelector('.nav-links').style.display = 'none';
                     }
@@ -33,7 +33,7 @@
             });
         });
 
-        // Sticky Header Background
+
         window.addEventListener('scroll', function() {
             const header = document.querySelector('header');
             if(window.scrollY > 100) {
